@@ -20,7 +20,7 @@ description: Implement or review Telegram Bot API polling, webhooks, callbacks, 
 3. **Polling (default):** `getUpdates` with `timeout: 25`, `limit: 50`, `allowed_updates: ["message","callback_query","my_chat_member"]`; track `update_id` offset; call `deleteWebhook` before polling if needed.
 4. **Webhook (optional):** `setWebhook` with HTTPS, `secret_token`, validate `X-Telegram-Bot-Api-Secret-Token`; document mutual exclusion with polling.
 5. **Callbacks:** format `v1:<kind>:<action>:<id>:<nonce>`; always `answerCallbackQuery`; validate chat, nonce, expiry server-side.
-6. **Messages:** HTML escape user content; chunk at 4096; redact via `@agent-remote/shared` before send.
+6. **Messages:** HTML escape user content; chunk at 4096; redact via `@synthet/synth-agent-remote-shared` before send.
 7. **Commands:** `/start`, `/help`, `/pair`, `/status`, `/sessions`, `/new`, `/ask`, `/approve`, `/deny`, `/logs`, `/diff`, `/stop`, `/mcp`, `/hooks`, `/loopback`, `/settings` — delegate actions to bridge RPC.
 8. Add Vitest tests with mocked HTTP; cover unauthorized chat, 409, 429 retry.
 

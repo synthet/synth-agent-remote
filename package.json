@@ -11,7 +11,7 @@
     "lint": "eslint packages --max-warnings 0",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "dev:bridge": "pnpm --filter @agent-remote/bridge run dev",
+    "dev:bridge": "pnpm --filter @synthet/synth-agent-remote-bridge run dev",
     "clean": "pnpm -r exec rimraf dist"
   },
   "devDependencies": {

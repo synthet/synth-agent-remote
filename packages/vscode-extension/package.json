@@ -73,7 +73,7 @@
     "dev": "tsup src/extension.ts --format cjs --platform node --external vscode --watch"
   },
   "dependencies": {
-    "@agent-remote/shared": "workspace:*"
+    "@synthet/synth-agent-remote-shared": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",

@@ -166,8 +166,8 @@ async function installHooks(): Promise<void> {
   const config = {
     version: 1,
     hooks: {
-      beforeShellExecution: [{ command: "npx", args: ["@agent-remote/hooks", "agent-remote-before-shell"] }],
-      afterShellExecution: [{ command: "npx", args: ["@agent-remote/hooks", "agent-remote-after-shell"] }],
+      beforeShellExecution: [{ command: "npx", args: ["@synthet/synth-agent-remote-hooks", "agent-remote-before-shell"] }],
+      afterShellExecution: [{ command: "npx", args: ["@synthet/synth-agent-remote-hooks", "agent-remote-after-shell"] }],
     },
   };
 

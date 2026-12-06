@@ -2,7 +2,7 @@
 
 ## Identity
 
-Local-first **Agent Remote Control**: Telegram + MCP + hooks around a **bridge** on `127.0.0.1`. Monorepo `agent-remote-control`, packages `@agent-remote/*`.
+Local-first **Agent Remote Control**: Telegram + MCP + hooks around a **bridge** on `127.0.0.1`. Monorepo `agent-remote-control`, packages `@synthet/synth-agent-remote-*` (the two extension packages keep `@agent-remote/*`).
 
 ## Quick commands
 
@@ -13,7 +13,7 @@ pnpm install && pnpm build && pnpm test && pnpm lint
 ## Preferred loop
 
 1. Read relevant `.cursor/rules/*.mdc` (or this file + [AGENTS.md](AGENTS.md)).
-2. Touch **one package** per task; use shared Zod types from `@agent-remote/shared`.
+2. Touch **one package** per task; use shared Zod types from `@synthet/synth-agent-remote-shared`.
 3. Add/update tests with Vitest.
 4. Run `pnpm test` and `pnpm lint`.
 5. End with `.claude/commands/summarize-session.md` output.

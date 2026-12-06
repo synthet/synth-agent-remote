@@ -16,11 +16,11 @@ pnpm test
 
 | Package | Description |
 |---------|-------------|
-| `@agent-remote/shared` | Types, Zod schemas, parsers, utilities |
-| `@agent-remote/bridge` | Local orchestrator service |
-| `@agent-remote/telegram-bot` | Telegram Bot API adapter |
-| `@agent-remote/mcp-server` | MCP server `agent-remote-control` |
-| `@agent-remote/hooks` | Cursor hook scripts |
+| `@synthet/synth-agent-remote-shared` | Types, Zod schemas, parsers, utilities |
+| `@synthet/synth-agent-remote-bridge` | Local orchestrator service |
+| `@synthet/synth-agent-remote-telegram-bot` | Telegram Bot API adapter |
+| `@synthet/synth-agent-remote-mcp-server` | MCP server `agent-remote-control` |
+| `@synthet/synth-agent-remote-hooks` | Cursor hook scripts |
 | `@agent-remote/vscode-extension` | VS Code extension |
 | `@agent-remote/cursor-extension` | Cursor-specific integration |
 

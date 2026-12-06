@@ -31,4 +31,4 @@ Each `LoopbackEvent` includes:
 
 ## Implementation
 
-Code belongs in `packages/bridge` (dispatcher) and `@agent-remote/shared` (schemas). See `.cursor/rules/70-hooks-and-loopback.mdc`.
+Code belongs in `packages/bridge` (dispatcher) and `@synthet/synth-agent-remote-shared` (schemas). See `.cursor/rules/70-hooks-and-loopback.mdc`.

@@ -8,7 +8,7 @@ alwaysApply: false
 
 ## Do
 
-- Use **pnpm** workspaces; depend via `workspace:*` on `@agent-remote/shared`.
+- Use **pnpm** workspaces; depend via `workspace:*` on `@synthet/synth-agent-remote-shared`.
 - Enable TypeScript **strict**; export types from `shared` for all boundaries.
 - Define Zod schemas once in `shared`; infer types with `z.infer`.
 - Build packages with **tsup**; keep `dist/` out of git.

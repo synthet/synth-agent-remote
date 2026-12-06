@@ -24,11 +24,11 @@ vscode-extension / cursor-extension → spawn bridge, SecretStorage for bot toke
 
 | Package | Responsibility |
 |---------|----------------|
-| `@agent-remote/shared` | Zod schemas, types, parsers, redaction |
-| `@agent-remote/bridge` | Orchestrator; owns sessions, approvals, loopback |
-| `@agent-remote/telegram-bot` | Bot API client; polling default; no direct workspace access |
-| `@agent-remote/mcp-server` | MCP tools `remote.*`; connects to bridge only |
-| `@agent-remote/hooks` | Runtime hook scripts → bridge |
+| `@synthet/synth-agent-remote-shared` | Zod schemas, types, parsers, redaction |
+| `@synthet/synth-agent-remote-bridge` | Orchestrator; owns sessions, approvals, loopback |
+| `@synthet/synth-agent-remote-telegram-bot` | Bot API client; polling default; no direct workspace access |
+| `@synthet/synth-agent-remote-mcp-server` | MCP tools `remote.*`; connects to bridge only |
+| `@synthet/synth-agent-remote-hooks` | Runtime hook scripts → bridge |
 | `@agent-remote/vscode-extension` | VS Code UI, bridge lifecycle, secrets |
 | `@agent-remote/cursor-extension` | Thin Cursor-specific layer |
 
@@ -51,7 +51,7 @@ Node **>= 20**. Package manager: **pnpm 9**.
 
 - TypeScript **strict**; **Zod** for every boundary payload (Telegram, MCP, hooks, RPC, loopback).
 - Small modules; dependency injection for testability.
-- Match existing naming: `@agent-remote/*`, `agent-remote-*` bins.
+- Match existing naming: `@synthet/synth-agent-remote-*` packages (the VS Code and Cursor extension packages keep `@agent-remote/*`, because their names set the extension IDs), `agent-remote-*` bins.
 - Prefer explicit `AgentAdapter` implementations over ad hoc process control.
 
 ## Package boundaries
