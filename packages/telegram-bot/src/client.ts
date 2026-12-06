@@ -1,4 +1,4 @@
-import { TelegramError } from "@agent-remote/shared";
+import { TelegramError } from "@synthet/synth-agent-remote-shared";
 
 export interface TelegramApiResponse<T> {
   ok: boolean;

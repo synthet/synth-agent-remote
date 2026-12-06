@@ -1,5 +1,5 @@
 {
-  "name": "@agent-remote/shared",
+  "name": "@synthet/synth-agent-remote-shared",
   "version": "0.1.0",
   "homepage": "https://synthet.github.io",
   "private": true,

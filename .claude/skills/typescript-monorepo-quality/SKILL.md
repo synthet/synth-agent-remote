@@ -13,7 +13,7 @@ description: Maintain pnpm workspace structure, strict TypeScript, shared Zod sc
 ## Procedure
 
 1. Read `.cursor/rules/30-typescript-monorepo.mdc` and root `package.json`, `tsconfig.base.json`.
-2. **Workspace:** `pnpm-workspace.yaml` includes `packages/*`; depend on `@agent-remote/shared` via `workspace:*`.
+2. **Workspace:** `pnpm-workspace.yaml` includes `packages/*`; depend on `@synthet/synth-agent-remote-shared` via `workspace:*`.
 3. **Shared first:** add Zod schemas and types to `packages/shared` before consumers.
 4. **Build:** tsup per package → `dist/`; root `pnpm build` runs recursive build.
 5. **Strict TS:** extend `tsconfig.base.json`; no implicit any on protocol types.

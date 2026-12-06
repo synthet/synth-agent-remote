@@ -24,11 +24,11 @@ vscode-extension / cursor-extension → spawn bridge, SecretStorage for bot toke
 
 | Package | Responsibility |
 |---------|----------------|
-| `@agent-remote/shared` | Zod schemas, types, parsers, redaction |
-| `@agent-remote/bridge` | Orchestrator; owns sessions, approvals, loopback |
-| `@agent-remote/telegram-bot` | Bot API client; polling default; no direct workspace access |
-| `@agent-remote/mcp-server` | MCP tools `remote.*`; connects to bridge only |
-| `@agent-remote/hooks` | Runtime hook scripts → bridge |
+| `@synthet/synth-agent-remote-shared` | Zod schemas, types, parsers, redaction |
+| `@synthet/synth-agent-remote-bridge` | Orchestrator; owns sessions, approvals, loopback |
+| `@synthet/synth-agent-remote-telegram-bot` | Bot API client; polling default; no direct workspace access |
+| `@synthet/synth-agent-remote-mcp-server` | MCP tools `remote.*`; connects to bridge only |
+| `@synthet/synth-agent-remote-hooks` | Runtime hook scripts → bridge |
 | `@agent-remote/vscode-extension` | VS Code UI, bridge lifecycle, secrets |
 | `@agent-remote/cursor-extension` | Thin Cursor-specific layer |
 

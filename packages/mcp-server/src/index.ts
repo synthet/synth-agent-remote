@@ -19,7 +19,7 @@ import {
   RemoteNotifyInputSchema,
   RemoteReportDiffInputSchema,
   RemoteRequestApprovalInputSchema,
-} from "@agent-remote/shared";
+} from "@synthet/synth-agent-remote-shared";
 import { McpBridgeClient } from "./bridge-client.js";
 const bridgeUrl = process.env.AGENT_REMOTE_BRIDGE_URL ?? "http://127.0.0.1:3847";
 const bridgeToken = process.env.AGENT_REMOTE_BRIDGE_TOKEN ?? "";

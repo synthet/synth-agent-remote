@@ -5,7 +5,7 @@ import {
   TelegramClient,
   TelegramPoller,
   UpdateRouter,
-} from "@agent-remote/telegram-bot";
+} from "@synthet/synth-agent-remote-telegram-bot";
 
 export { BridgeContext, type BridgeConfig } from "./bridge-context.js";
 export { createBridgeServer } from "./server.js";

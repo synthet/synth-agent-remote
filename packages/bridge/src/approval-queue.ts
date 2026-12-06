@@ -1,4 +1,4 @@
-import type { ActionType, ApprovalRequest, ApprovalStatus, RiskLevel } from "@agent-remote/shared";
+import type { ActionType, ApprovalRequest, ApprovalStatus, RiskLevel } from "@synthet/synth-agent-remote-shared";
 import { generateId, generateNonce } from "./lib/ids.js";
 
 export interface CreateApprovalInput {

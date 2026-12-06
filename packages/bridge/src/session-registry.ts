@@ -1,4 +1,4 @@
-import type { Session, SessionStatus, StartSessionInput } from "@agent-remote/shared";
+import type { Session, SessionStatus, StartSessionInput } from "@synthet/synth-agent-remote-shared";
 import { generateId } from "./lib/ids.js";
 
 export class SessionRegistry {

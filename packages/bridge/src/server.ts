@@ -1,10 +1,10 @@
 import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
 import { URL } from "node:url";
-import { AuthError } from "@agent-remote/shared";
+import { AuthError } from "@synthet/synth-agent-remote-shared";
 import type { BridgeContext } from "./bridge-context.js";
-import type { HookEvent } from "@agent-remote/shared";
+import type { HookEvent } from "@synthet/synth-agent-remote-shared";
 import { generateId } from "./lib/ids.js";
-import { buildCallbackData } from "@agent-remote/shared";
+import { buildCallbackData } from "@synthet/synth-agent-remote-shared";
 
 function readBody(req: IncomingMessage): Promise<string> {
   return new Promise((resolve, reject) => {

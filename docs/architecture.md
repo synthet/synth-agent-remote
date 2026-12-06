@@ -32,11 +32,11 @@ Workspace + agents (CLI / MCP / hooks)
 
 | Package | Role |
 |---------|------|
-| `@agent-remote/shared` | Zod schemas, types, parsers, redaction |
-| `@agent-remote/bridge` | Orchestrator; sessions, approvals, loopback |
-| `@agent-remote/telegram-bot` | Bot API; polling default |
-| `@agent-remote/mcp-server` | MCP `agent-remote-control` (stdio) |
-| `@agent-remote/hooks` | Hook scripts → bridge |
+| `@synthet/synth-agent-remote-shared` | Zod schemas, types, parsers, redaction |
+| `@synthet/synth-agent-remote-bridge` | Orchestrator; sessions, approvals, loopback |
+| `@synthet/synth-agent-remote-telegram-bot` | Bot API; polling default |
+| `@synthet/synth-agent-remote-mcp-server` | MCP `agent-remote-control` (stdio) |
+| `@synthet/synth-agent-remote-hooks` | Hook scripts → bridge |
 | `@agent-remote/vscode-extension` | UI, secrets, bridge lifecycle |
 | `@agent-remote/cursor-extension` | Cursor-specific thin layer |
 

@@ -1,5 +1,5 @@
 {
-  "name": "@agent-remote/bridge",
+  "name": "@synthet/synth-agent-remote-bridge",
   "version": "0.1.0",
   "homepage": "https://synthet.github.io",
   "private": true,
@@ -15,8 +15,8 @@
     "start": "node dist/cli.js"
   },
   "dependencies": {
-    "@agent-remote/shared": "workspace:*",
-    "@agent-remote/telegram-bot": "workspace:*"
+    "@synthet/synth-agent-remote-shared": "workspace:*",
+    "@synthet/synth-agent-remote-telegram-bot": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",

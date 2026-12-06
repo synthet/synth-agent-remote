@@ -1,10 +1,10 @@
 import { spawn, type ChildProcess } from "node:child_process";
 import { access } from "node:fs/promises";
 import { constants } from "node:fs";
-import type { AgentAdapter } from "@agent-remote/shared";
-import type { DiffSummary, LogEvent } from "@agent-remote/shared";
-import type { LoopbackEvent } from "@agent-remote/shared";
-import type { SessionHandle, SessionStatus, StartSessionInput } from "@agent-remote/shared";
+import type { AgentAdapter } from "@synthet/synth-agent-remote-shared";
+import type { DiffSummary, LogEvent } from "@synthet/synth-agent-remote-shared";
+import type { LoopbackEvent } from "@synthet/synth-agent-remote-shared";
+import type { SessionHandle, SessionStatus, StartSessionInput } from "@synthet/synth-agent-remote-shared";
 import { generateId } from "../lib/ids.js";
 
 interface CliSession {

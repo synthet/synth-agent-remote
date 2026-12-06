@@ -35,7 +35,7 @@ description: Design and implement the agent-remote-control MCP server tools, res
 
 ## Done criteria
 
-- Tool list matches schemas in `@agent-remote/shared`.
+- Tool list matches schemas in `@synthet/synth-agent-remote-shared`.
 - Bridge auth required on every bridge call.
 - `pnpm build` produces `dist/index.js` for MCP config path.
 

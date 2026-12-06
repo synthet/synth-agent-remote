@@ -1,4 +1,4 @@
-import type { HookEvent, HookPhase } from "@agent-remote/shared";
+import type { HookEvent, HookPhase } from "@synthet/synth-agent-remote-shared";
 import { generateId } from "./lib/ids.js";
 
 const HOOK_NAME_TO_PHASE: Record<string, HookPhase> = {

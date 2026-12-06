@@ -1,4 +1,4 @@
-import { redact } from "@agent-remote/shared";
+import { redact } from "@synthet/synth-agent-remote-shared";
 import { generateId } from "./lib/ids.js";
 
 export interface AuditEntry {

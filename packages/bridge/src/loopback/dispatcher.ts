@@ -1,4 +1,4 @@
-import type { LoopbackEvent, LoopbackKind, LoopbackSource } from "@agent-remote/shared";
+import type { LoopbackEvent, LoopbackKind, LoopbackSource } from "@synthet/synth-agent-remote-shared";
 import { generateId } from "../lib/ids.js";
 import type { AuditLog } from "../audit-log.js";
 import type { AgentAdapterRegistry } from "../adapters/registry.js";

@@ -14,7 +14,7 @@ Implement **one** scoped feature in **one** package with tests, without violatin
 ## Steps
 
 1. Restate the feature scope and owning package (user request or $ARGUMENTS).
-2. Confirm schemas exist in `@agent-remote/shared`; add Zod types there first if needed.
+2. Confirm schemas exist in `@synthet/synth-agent-remote-shared`; add Zod types there first if needed.
 3. Implement minimal change in the owning package only.
 4. Wire through bridge RPC if the feature crosses Telegram/MCP/hooks/extension.
 5. Add/update Vitest tests; mock external I/O.

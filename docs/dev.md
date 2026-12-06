@@ -9,7 +9,7 @@ pnpm test
 ## Run bridge standalone
 
 ```bash
-pnpm --filter @agent-remote/bridge run build
+pnpm --filter @synthet/synth-agent-remote-bridge run build
 AGENT_REMOTE_TELEGRAM_TOKEN=... node packages/bridge/dist/cli.js
 ```
 

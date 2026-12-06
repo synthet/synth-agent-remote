@@ -1,5 +1,5 @@
 {
-  "name": "@agent-remote/hooks",
+  "name": "@synthet/synth-agent-remote-hooks",
   "version": "0.1.0",
   "homepage": "https://synthet.github.io",
   "private": true,
@@ -18,7 +18,7 @@
     "dev": "tsup src/bin/*.ts src/index.ts --format esm --watch"
   },
   "dependencies": {
-    "@agent-remote/shared": "workspace:*"
+    "@synthet/synth-agent-remote-shared": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",

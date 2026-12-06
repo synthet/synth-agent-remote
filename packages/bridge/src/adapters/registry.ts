@@ -1,5 +1,5 @@
-import type { AgentAdapter } from "@agent-remote/shared";
-import type { StartSessionInput } from "@agent-remote/shared";
+import type { AgentAdapter } from "@synthet/synth-agent-remote-shared";
+import type { StartSessionInput } from "@synthet/synth-agent-remote-shared";
 import { CursorCliAgentAdapter } from "./cli-adapter.js";
 import { NoopAgentAdapter } from "./noop-adapter.js";
 import { SdkAgentAdapter } from "./sdk-adapter.js";

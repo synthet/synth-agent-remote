@@ -1,4 +1,4 @@
-import { TelegramError } from "@agent-remote/shared";
+import { TelegramError } from "@synthet/synth-agent-remote-shared";
 import type { TelegramClient } from "./client.js";
 import type { UpdateRouter } from "./router.js";
 

@@ -6,7 +6,7 @@ import {
   parseCallbackData,
   parseTelegramCommand,
   redact,
-} from "@agent-remote/shared";
+} from "@synthet/synth-agent-remote-shared";
 import type { TelegramClient } from "./client.js";
 import type { BridgeClient } from "./bridge-client.js";
 

@@ -1,4 +1,4 @@
-import { DEFAULT_RATE_LIMITS } from "@agent-remote/shared";
+import { DEFAULT_RATE_LIMITS } from "@synthet/synth-agent-remote-shared";
 
 interface Bucket {
   count: number;
