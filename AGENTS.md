@@ -51,7 +51,7 @@ Node **>= 20**. Package manager: **pnpm 9**.
 
 - TypeScript **strict**; **Zod** for every boundary payload (Telegram, MCP, hooks, RPC, loopback).
 - Small modules; dependency injection for testability.
-- Match existing naming: `@agent-remote/*`, `agent-remote-*` bins.
+- Match existing naming: `@synthet/synth-agent-remote-*` packages (the VS Code and Cursor extension packages keep `@agent-remote/*`, because their names set the extension IDs), `agent-remote-*` bins.
 - Prefer explicit `AgentAdapter` implementations over ad hoc process control.
 
 ## Package boundaries

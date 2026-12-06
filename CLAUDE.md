@@ -2,7 +2,7 @@
 
 ## Identity
 
-Local-first **Agent Remote Control**: Telegram + MCP + hooks around a **bridge** on `127.0.0.1`. Monorepo `agent-remote-control`, packages `@agent-remote/*`.
+Local-first **Agent Remote Control**: Telegram + MCP + hooks around a **bridge** on `127.0.0.1`. Monorepo `agent-remote-control`, packages `@synthet/synth-agent-remote-*` (the two extension packages keep `@agent-remote/*`).
 
 ## Quick commands
 
