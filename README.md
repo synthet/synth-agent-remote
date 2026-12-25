@@ -1,3 +1,5 @@
+<img src="assets/icon-256.png" width="96" height="96" alt="Synth Agent Remote icon">
+
 # Synth Agent Remote
 
 Local-first remote control for Cursor/VS Code agentic coding sessions via Telegram, MCP, and Cursor hooks.
