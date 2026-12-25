@@ -1,5 +1,4 @@
 import * as vscode from "vscode";
-import * as path from "node:path";
 import { BridgeProcessManager } from "./bridge-manager.js";
 import { ExtensionBridgeApi } from "./bridge-api.js";
 import { AgentRemoteTreeProvider } from "./tree-provider.js";
@@ -105,7 +104,7 @@ async function clearToken(context: vscode.ExtensionContext): Promise<void> {
   vscode.window.showInformationMessage("Telegram token cleared");
 }
 
-async function showDashboard(context: vscode.ExtensionContext): Promise<void> {
+async function showDashboard(_context: vscode.ExtensionContext): Promise<void> {
   const panel = vscode.window.createWebviewPanel(
     "agentRemoteDashboard",
     "Agent Remote",
@@ -159,10 +158,6 @@ async function installHooks(): Promise<void> {
   );
   if (confirm !== "Install") return;
 
-  const hooksDir = path.join(
-    vscode.workspace.workspaceFolders![0]!.uri.fsPath,
-    ".cursor",
-  );
   const config = {
     version: 1,
     hooks: {
